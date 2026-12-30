@@ -8,11 +8,12 @@ from pinecone import Pinecone
 from pypdf import PdfReader
 
 from app.config import settings
-
+   
 BATCH_SIZE = 96
 DEFAULT_CHUNK_SIZE = 1000
 DEFAULT_CHUNK_OVERLAP = 200
 TEXT_FIELD = "chunk_text"
+
 
 
 def _make_doc_prefix(file_path: Path) -> str:
